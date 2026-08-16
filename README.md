@@ -49,6 +49,16 @@ My long-term objective is to connect rigorous computer science research with pra
 | SaaS and enterprise systems | EquiPulse AI, offline-first ERP and POS concepts, and multi-tenant applications | Building resilient tools for real business operations |
 | Technical consulting | Architecture, AI-driven workflows, and conversion-focused digital systems | Helping teams move from ideas to dependable delivery |
 
+## Impact Snapshot
+
+| Indicator | Evidence |
+|:---|:---|
+| National reach | EquiSaaS BD technology initiatives designed to connect skill development and software production across 64 districts in Bangladesh |
+| Data analytics | More than 50,000 corporate records analyzed in a TCS and Deloitte job simulation |
+| Security analysis | 15 critical vulnerabilities identified with IAM remediation strategies in a simulated assessment |
+| Performance improvement | 40 percent page-load improvement delivered through responsive WordPress engineering |
+| Consulting outcome | Up to 45 percent customer-acquisition-cost reduction reported across selected digital growth engagements |
+
 ## Selected Experience
 
 | Role | Organization | Period | Scope |

@@ -5,7 +5,11 @@
   <p>
     <a href="https://kholipha-ahmmad-al-amin.equisaas-bd.com/">Portfolio</a>
     <span> | </span>
-    <a href="https://www.linkedin.com/in/kholipha-ahmmad-al-amin/">LinkedIn</a>
+    <a href="https://github.com/kholipha-ahmmad-al-amin">GitHub</a>
+    <span> | </span>
+    <a href="https://scholar.google.com/citations?user=q-k7pdIAAAAJ&hl=en">Google Scholar</a>
+    <span> | </span>
+    <a href="https://www.linkedin.com/in/kholipha-ahmmad-al-amin">LinkedIn</a>
     <span> | </span>
     <a href="https://orcid.org/0009-0006-6747-304X">ORCID</a>
     <span> | </span>
@@ -90,22 +94,126 @@ My professional development includes AI+ Foundation and AI+ Prompt Engineer Leve
 
 I am interested in technically ambitious work that sits between software engineering, applied research, and measurable business outcomes. I welcome conversations about SaaS architecture, full-stack product development, computer vision, predictive analytics, data workflows, and technology initiatives that expand access to practical skills.
 
-## Contact
+## Professional and Public Links
 
-| Channel | Link |
+The directory below brings together my academic identity, research presence, professional profiles, technical work, creative output, public communities, and direct communication channels.
+
+### Academic, Research, and Knowledge
+
+| Platform | Profile |
+|:---|:---|
+| Google Scholar | [Citation profile](https://scholar.google.com/citations?user=q-k7pdIAAAAJ&hl=en) |
+| ORCID | [Research identifier: 0009-0006-6747-304X](https://orcid.org/0009-0006-6747-304X) |
+| ResearchGate | [Research profile](https://www.researchgate.net/profile/Kholipha-Ahmmad-Al-Amin/) |
+| Wikipedia | [User page](https://en.wikipedia.org/wiki/User:Kholipha_Ahmmad_Al-Amin) |
+| Medium | [Articles and essays](https://medium.com/@kholifaahmadalamin) |
+| Quora | [Bangla profile](https://bn.quora.com/profile/Kholifa-Ahmad-Al-Amin) |
+
+### Professional, Business, and Freelance
+
+| Platform | Profile |
+|:---|:---|
+| Portfolio | [kholipha-ahmmad-al-amin.equisaas-bd.com](https://kholipha-ahmmad-al-amin.equisaas-bd.com) |
+| LinkedIn | [Professional profile](https://www.linkedin.com/in/kholipha-ahmmad-al-amin) |
+| Upwork | [Freelance profile](https://www.upwork.com/freelancers/~012aa2f79584cb8722) |
+| Fiverr | [Services profile](https://www.fiverr.com/kholifaalamin) |
+| Wellfound | [Startup and professional profile](https://wellfound.com/u/kholipha-ahmmad-al-amin) |
+| NextJobz Bangladesh | [Professional profile](https://nextjobz.com.bd/profile-view/kholipha-ahmmad-al-amin-035) |
+| Cal.com | [Schedule a conversation](https://cal.com/kholipha-ahmmad-al-amin/) |
+
+### Developer, Data, and Technical Platforms
+
+| Platform | Profile |
+|:---|:---|
+| GitHub | [Open-source work and repositories](https://github.com/kholipha-ahmmad-al-amin) |
+| GitLab | [Code and project profile](https://gitlab.com/kholipha.ahmmad.al.amin) |
+| Kaggle | [Data science profile](https://www.kaggle.com/kholiphaahmmadalamin) |
+| Hugging Face | [Machine learning profile](https://huggingface.co/kholipha-ahmmad-al-amin) |
+| Google Developer Profile | [Developer profile](https://me.developers.google.com/u/kholipha) |
+| Replit | [Coding profile](https://replit.com/@kholifaahmadala) |
+| Devpost | [Hackathon and project profile](https://devpost.com/kholifaahmadalamin) |
+| HackerRank | [Programming profile](https://www.hackerrank.com/profile/kholifaahmadala1) |
+| LeetCode | [Problem-solving profile](https://leetcode.com/u/Kholipha/) |
+| Stack Overflow | [Developer profile](https://stackoverflow.com/users/30971020/kholipha-ahmmad-al-amin) |
+| CodeDex | [Learning profile](https://www.codedex.io/@anms5519) |
+| Credly | [Credentials profile](https://www.credly.com/users/kholipha-ahmmad-al-amin) |
+| DEV Community | [Technical writing profile](https://dev.to/kholipha_ahmmadalamin_0) |
+| Twine | [Creative services profile](https://www.twine.net/kholifaahmadalamin94) |
+| Product Hunt | [Product profile](https://www.producthunt.com/@kholipha_ahmmad_al_amin) |
+
+### Design, Creative, and Media
+
+| Platform | Profile |
+|:---|:---|
+| Figma | [Design profile](https://www.figma.com/@kholiphaahmmada/) |
+| Behance | [Creative portfolio](https://www.behance.net/kholifaal-amin) |
+| Dribbble | [Design profile](https://dribbble.com/kholipha_ahmmad_al-amin) |
+| Creative Market | [Creative marketplace profile](https://creativemarket.com/users/KholiphaAhmmadAl-Amin) |
+| Webflow | [Web design profile](https://webflow.com/@kholipha-ahmmad-al-amin) |
+| YouTube | [Video channel](https://www.youtube.com/@kholipha-ahmmad-al-amin) |
+| Vimeo | [Video portfolio](https://vimeo.com/kholiphaahmmadalamin) |
+| Tumblr | [Creative profile](https://www.tumblr.com/kholiphaahmmadal-amin) |
+| Pinterest | [Visual profile](https://www.pinterest.com/kholiphaahmmadalamin/) |
+| TikTok | [Short-form video profile](https://www.tiktok.com/@kholiphaahmmadalamin) |
+
+### Social, Community, and Public Presence
+
+| Platform | Profile |
+|:---|:---|
+| X | [@al_amin5519](https://x.com/al_amin5519) |
+| Facebook | [Public profile](https://www.facebook.com/kholipha.ahmmad.al.amin) |
+| Instagram | [Public profile](https://www.instagram.com/kholipha.ahmmad.al.amin) |
+| Threads | [Public profile](https://www.threads.com/@kholipha.ahmmad.al.amin) |
+| Bluesky | [Public profile](https://bsky.app/profile/kholipha-al-amin.bsky.social) |
+| Mastodon | [@anms5519](https://mastodon.social/@anms5519) |
+| Reddit | [Far_Welder_848](https://www.reddit.com/user/Far_Welder_848/) |
+| Patreon | [Creator page](https://www.patreon.com/cw/KholiphaAhmmadAl_Amin) |
+| Skool | [Community profile](https://skool.com/@kholipha-ahmmad-al-amin-6660) |
+| Meta AI | [Public profile](https://www.meta.ai/@kholipha.ahmmad.al.amin) |
+
+### Direct Contact
+
+| Channel | Contact |
 |:---|:---|
 | Email | [kholifaahmadalamin@gmail.com](mailto:kholifaahmadalamin@gmail.com) |
-| Portfolio | [kholipha-ahmmad-al-amin.equisaas-bd.com](https://kholipha-ahmmad-al-amin.equisaas-bd.com/) |
-| LinkedIn | [linkedin.com/in/kholipha-ahmmad-al-amin](https://www.linkedin.com/in/kholipha-ahmmad-al-amin/) |
-| ORCID | [0009-0006-6747-304X](https://orcid.org/0009-0006-6747-304X) |
-| Schedule a conversation | [cal.com/kholipha-ahmmad-al-amin](https://cal.com/kholipha-ahmmad-al-amin/) |
-| X | [x.com/al_amin5519](https://x.com/al_amin5519) |
+| Phone | [+880 1320 389539](tel:+8801320389539) |
+| WhatsApp | [Message on WhatsApp](https://wa.me/8801320389539) |
+| Telegram | [Message on Telegram](https://t.me/+8801320389539) |
 
-## GitHub Activity
+## GitHub Activity and Statistics
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kholipha-ahmmad-al-amin&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub contribution statistics" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kholipha-ahmmad-al-amin&layout=compact&hide_border=true&theme=default" alt="Most used programming languages" width="49%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=kholipha-ahmmad-al-amin&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub contribution statistics" width="49%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kholipha-ahmmad-al-amin&layout=compact&langs_count=10&hide_border=true&theme=tokyonight" alt="Most used programming languages" width="49%" />
 </div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=kholipha-ahmmad-al-amin&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak statistics" width="70%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kholipha-ahmmad-al-amin&theme=tokyonight" alt="GitHub profile contribution details" width="98%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kholipha-ahmmad-al-amin&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="98%" />
+</div>
+
+### Selected Repository Metrics
+
+<div align="center">
+  <a href="https://github.com/kholipha-ahmmad-al-amin/computer-vision-image-restoration"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=computer-vision-image-restoration&theme=tokyonight&hide_border=true" alt="Computer vision image restoration repository statistics" width="49%" /></a>
+  <a href="https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=time-series-loadshedding-forecast&theme=tokyonight&hide_border=true" alt="Electricity loadshedding forecast repository statistics" width="49%" /></a>
+  <a href="https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=jupyter-mental-stress-text-study&theme=tokyonight&hide_border=true" alt="Mental stress text study repository statistics" width="49%" /></a>
+  <a href="https://github.com/kholipha-ahmmad-al-amin/auto-cut-studio"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=auto-cut-studio&theme=tokyonight&hide_border=true" alt="Auto Cut Studio repository statistics" width="49%" /></a>
+</div>
+
+<p align="center"><small>These cards are live views generated from public GitHub activity and may update automatically as the account changes.</small></p>
 
 <p align="center"><small>Profile content reflects the experience, research, education, and professional interests presented in my current resume.</small></p>

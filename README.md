@@ -1,84 +1,158 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" alt="Abstract technology banner" width="100%" />
+<div align="center">
+
+# Kholipha Ahmmad Al-Amin
+
+**Multidisciplinary Software Engineer · SaaS Founder · AI and Data Practitioner**
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=0F766E&center=true&vCenter=true&width=850&height=42&lines=Building+full-stack+products+for+real+users;Designing+applied+AI+and+data+systems;Researching+computer+vision+and+predictive+analytics;Founder+and+CEO+at+EquiSaaS+BD" alt="Animated professional focus lines" />
+</a>
+
+<p>Building dependable full-stack systems, applied AI products, research workflows, and business-ready digital experiences from Bangladesh.</p>
+
+<p>
+  <a href="https://kholipha-ahmmad-al-amin.equisaas-bd.com/"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/kholipha-ahmmad-al-amin"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://scholar.google.com/citations?user=q-k7pdIAAAAJ&hl=en"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar" /></a>
+  <a href="https://www.linkedin.com/in/kholipha-ahmmad-al-amin"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://orcid.org/0009-0006-6747-304X"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
 </p>
 
-<div align="center">
-  <h1>Kholipha Ahmmad Al-Amin</h1>
-  <p><strong>Multidisciplinary Software Engineer · SaaS Founder · AI and Data Practitioner</strong></p>
-  <p>Building dependable full-stack systems, applied AI products, research workflows, and business-ready digital experiences from Bangladesh.</p>
-  <p>
-    <a href="https://kholipha-ahmmad-al-amin.equisaas-bd.com/">Portfolio</a>
-    · <a href="https://github.com/kholipha-ahmmad-al-amin">GitHub</a>
-    · <a href="https://scholar.google.com/citations?user=q-k7pdIAAAAJ&hl=en">Google Scholar</a>
-    · <a href="https://www.linkedin.com/in/kholipha-ahmmad-al-amin">LinkedIn</a>
-    · <a href="https://orcid.org/0009-0006-6747-304X">ORCID</a>
-    · <a href="mailto:kholifaahmadalamin@gmail.com">Email</a>
-  </p>
+<p>
+  <a href="#professional-profile">Profile</a> ·
+  <a href="#research-and-engineering-portfolio">Work</a> ·
+  <a href="#selected-experience">Experience</a> ·
+  <a href="#technical-skills-and-technology-stack">Skills</a> ·
+  <a href="#github-activity-and-statistics">Statistics</a> ·
+  <a href="#contact">Contact</a>
+</p>
+
 </div>
 
-<br />
+---
 
-## Profile
+## Professional Profile
 
-I am a Computer Science and Engineering professional focused on software that is useful, maintainable, and grounded in real operational needs. My work combines full-stack product engineering, AI-enabled workflows, data analytics, enterprise systems architecture, and applied research.
+I am a Computer Science and Engineering professional focused on building software that is useful, maintainable, and grounded in real operational needs. My work combines full-stack product engineering, AI-enabled workflows, data analytics, enterprise systems architecture, and applied research.
 
-As Founder and Chief Executive Officer of [EquiSaaS BD](https://equisaas-bd.com/), I lead cooperative technology initiatives, SaaS ecosystems, and localized digital products. Through [AR IT Consultancy](https://aritconsultancy.com/), I work on technical architecture, software delivery, and digital growth systems for clients across the United States, United Kingdom, Canada, and Australia.
+As Founder and Chief Executive Officer of [EquiSaaS BD](https://equisaas-bd.com/), I lead the development of cooperative technology initiatives, SaaS ecosystems, and localized digital products. Through [AR IT Consultancy](https://aritconsultancy.com/), I work on technical architecture, software delivery, and digital growth systems for clients across the United States, United Kingdom, Canada, and Australia.
 
 My long-term objective is to connect rigorous computer science research with practical, inclusive technology that creates measurable value for organizations, communities, and young professionals.
 
-## At a Glance
+## Current Focus
 
-| Focus | Current position | Working context |
+| Area | Current work | Direction |
 |:---|:---|:---|
-| Software engineering | Founder and CEO at EquiSaaS BD | Cooperative technology, SaaS ecosystems, ERP and POS concepts |
-| Technical consulting | Principal Consultant at AR IT Consultancy | Architecture, AI workflows, product delivery, and digital growth |
-| Applied research | Computer vision, deep learning, NLP, and predictive analytics | THETAEnhancer+, loadshedding forecasting, mental-stress text analysis |
-| Academic direction | BSc in Computer Science and Engineering | ADUST, CGPA 3.58 out of 4.00, expected Aug 2026 |
-| Base | Dhaka, Bangladesh | Building for local relevance and international collaboration |
+| Applied artificial intelligence | Computer vision, deep learning, natural language processing, and predictive analytics | Translating research methods into usable systems |
+| Computer vision research | [THETAEnhancer+](https://thetaenhancer.onrender.com) | Restoring degraded visual data and enhancing low-resolution imagery |
+| Predictive analytics | [Electricity loadshedding forecast](https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast) | Studying grid instability and demand patterns in Bangladesh |
+| SaaS and enterprise systems | EquiPulse AI, offline-first ERP and POS concepts, and multi-tenant applications | Building resilient tools for real business operations |
+| Technical consulting | Architecture, AI-driven workflows, and conversion-focused digital systems | Helping teams move from ideas to dependable delivery |
 
-## What I Build
+## Selected Experience
 
-| Product systems | Applied intelligence | Delivery practice |
-|:---|:---|:---|
-| Multi-tenant SaaS, offline-first workflows, ERP and POS concepts, and modern web applications | Image restoration, predictive analytics, NLP pipelines, explainable AI, and LLM-enabled workflows | Clean architecture, measurable outcomes, maintainable code, and thoughtful user experience |
+| Role | Organization | Period | Scope |
+|:---|:---|:---:|:---|
+| Founder and Chief Executive Officer | [EquiSaaS BD](https://equisaas-bd.com/) | Jan 2024 to present | Leading a decentralized, sweat-equity-driven technology cooperative connecting skill development and software production across Bangladesh |
+| Principal Consultant and Software Engineer | [AR IT Consultancy](https://aritconsultancy.com/) | Jan 2023 to present | Directing system architecture, software engineering, AI-enabled workflows, and ROI-focused digital solutions |
+| Data Analytics and Cybersecurity Specialist, job simulations | Tata Consultancy Services and Deloitte via Forage | Mar 2024 to Jul 2024 | Analyzed more than 50,000 corporate records, built Power BI dashboards, and identified 15 critical vulnerabilities in simulated security assessments |
+| WordPress Design and Developer Intern | Akbor Skills Development Limited | Feb 2024 to Aug 2024 | Developed responsive WordPress applications and improved page load performance by 40 percent |
 
-## Selected Work
+## Research and Engineering Portfolio
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### THETAEnhancer+
 
-A computer vision and deep learning research project focused on restoring degraded visual data and enhancing low-resolution imagery. Explore the live project at [thetaenhancer.onrender.com](https://thetaenhancer.onrender.com).
+An AI-driven image restoration framework for reconstructing degraded visual data and enhancing low-resolution imagery using computer vision and deep learning.
+
+[Open live project](https://thetaenhancer.onrender.com)
+
+</td>
+<td width="50%" valign="top">
 
 ### EquiPulse AI
 
 An AI-native, offline-first ERP and POS concept developed within the EquiSaaS BD ecosystem for resilient business operations and localized software adoption.
 
+[Explore EquiSaaS BD](https://equisaas-bd.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### Electricity Loadshedding Forecast
 
-A predictive analytics project studying grid instability and loadshedding patterns in the Bangladesh National Grid. View the repository at [time-series-loadshedding-forecast](https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast).
+A predictive analytics project studying grid instability and loadshedding patterns in the Bangladesh National Grid.
+
+[View repository](https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast)
+
+</td>
+<td width="50%" valign="top">
 
 ### Mental Stress Text Study
 
-An NLP workflow for feature extraction and text classification of mental-stress signals in social media data. View the repository at [jupyter-mental-stress-text-study](https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study).
+An NLP workflow for feature extraction and text classification of mental-stress signals in social media data.
 
-| Research repository | Primary methods | Output |
+[View repository](https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study)
+
+</td>
+</tr>
+</table>
+
+| Research repository | Primary methods | Contribution |
 |:---|:---|:---|
-| [Computer Vision Image Restoration](https://github.com/kholipha-ahmmad-al-amin/computer-vision-image-restoration) | Python, PyTorch, image processing | Research-oriented visual restoration experiments |
-| [Electricity Loadshedding Forecast](https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast) | Python, machine learning, time-series analysis | Grid-instability and loadshedding forecasting study |
-| [Mental Stress Text Study](https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study) | NLP, text classification, Jupyter | Social-media text analysis workflow |
-| KNN Breast Cancer Diagnostic Pipeline | Scikit-learn, Pandas, preprocessing | Standardized diagnostic pipeline using k = 3 |
+| [Computer Vision Image Restoration](https://github.com/kholipha-ahmmad-al-amin/computer-vision-image-restoration) | Python, PyTorch, image processing | Research-oriented experimentation in image restoration and visual quality improvement |
+| [Electricity Loadshedding Forecast](https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast) | Python, machine learning, time series analysis | Predictive modelling for grid instability and loadshedding patterns in the Bangladesh National Grid |
+| [Mental Stress Text Study](https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study) | NLP, text classification, Jupyter | Feature extraction and classification of mental stress signals in social media text |
+| KNN Breast Cancer Diagnostic Pipeline | Scikit-learn, Pandas, data preprocessing | Standardized diagnostic workflow using median imputation, feature scaling, and K-nearest neighbors with k = 3 |
 
-## Experience
+## Technical Skills and Technology Stack
 
-| Role | Organization | Period | Selected contribution |
-|:---|:---|:---:|:---|
-| Founder and Chief Executive Officer | [EquiSaaS BD](https://equisaas-bd.com/) | Jan 2024 to present | Leading a decentralized, sweat-equity-driven technology cooperative connecting skill development and software production across Bangladesh |
-| Principal Consultant and Software Engineer | [AR IT Consultancy](https://aritconsultancy.com/) | Jan 2023 to present | Directing system architecture, software engineering, AI-enabled workflows, and ROI-focused digital solutions |
-| Data Analytics and Cybersecurity Specialist, job simulations | Tata Consultancy Services and Deloitte via Forage | Mar 2024 to Jul 2024 | Analyzed more than 50,000 corporate records, built Power BI dashboards, and identified 15 critical vulnerabilities in simulated security assessments |
-| WordPress Design and Developer Intern | Akbor Skills Development Limited | Feb 2024 to Aug 2024 | Developed responsive WordPress applications and improved page-load performance by 40 percent |
+The visual icon system below makes the primary technologies immediately recognizable. The complete inventory remains available in the expandable sections that follow.
 
-## Technical Capability Matrix
+### Languages and Core Development
 
-The complete skills inventory is organized below for fast scanning while keeping specialist areas available in a structured, readable format.
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,cs,cpp,java,js,ts,php,go,kotlin,swift,dart,sql,powershell,html,css,latex&perline=8&theme=light" alt="Programming and scripting technologies" />
+  </a>
+</p>
+
+### AI, Data, and Machine Learning
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,opencv,sklearn,huggingface,anaconda,jupyter&perline=8&theme=light" alt="AI, machine learning, and data technologies" />
+  </a>
+</p>
+
+### Web, Backend, and Application Engineering
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,vite,vue,angular,nodejs,express,fastapi,flask,laravel,spring,tailwind,redux,zustand,threejs,webgl&perline=8&theme=light" alt="Web and application engineering technologies" />
+  </a>
+</p>
+
+### Cloud, Data Platforms, and DevOps
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=aws,gcp,azure,cloudflare,docker,github,gitlab,postgres,mysql,mongodb,firebase,redis,vercel,supabase&perline=7&theme=light" alt="Cloud, data, and DevOps technologies" />
+  </a>
+</p>
+
+### Design, Desktop, Mobile, and Creative Tools
+
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=figma,blender,flutter,android,apple,electron,autocad&perline=7&theme=light" alt="Design, desktop, mobile, and creative technologies" />
+  </a>
+</p>
 
 <details open>
 <summary><strong>Programming and Scripting</strong></summary>
@@ -108,15 +182,15 @@ The complete skills inventory is organized below for fast scanning while keeping
 <summary><strong>Web Development and Modern Frontend</strong></summary>
 <br />
 
-<strong>Frontend frameworks and libraries:</strong> `React 18/19` `Next.js App Router` `Next.js Pages Router` `Vite` `TanStack Start` `TanStack Router` `Vue.js` `Angular` `Wouter`
+<strong>Frontend Frameworks and Libraries:</strong> `React 18/19` `Next.js App Router` `Next.js Pages Router` `Vite` `TanStack Start` `TanStack Router` `Vue.js` `Angular` `Wouter`
 
-<strong>State management and data fetching:</strong> `TanStack React Query` `Zustand` `Context API` `Redux`
+<strong>State Management and Data Fetching:</strong> `TanStack React Query` `Zustand` `Context API` `Redux`
 
-<strong>UI systems and styling:</strong> `Tailwind CSS v3/v4` `Radix UI` `Base UI` `Material UI` `Framer Motion` `Motion 11` `Lucide React` `React Icons` `Sonner` `CMDK` `Embla Carousel`
+<strong>UI Systems and Styling:</strong> `Tailwind CSS v3/v4` `Radix UI` `Base UI` `Material UI` `Framer Motion` `Motion 11` `Lucide React` `React Icons` `Sonner` `CMDK` `Embla Carousel`
 
-<strong>3D web and graphics:</strong> `Three.js` `React Three Fiber` `Drei` `Troika Three` `WebGL` `Canvas API` `Satori` `Resvg` `Yoga WASM`
+<strong>3D Web and Graphics:</strong> `Three.js` `React Three Fiber` `Drei` `Troika Three` `WebGL` `Canvas API` `Satori` `Resvg` `Yoga WASM`
 
-<strong>Real-time and collaboration:</strong> `Socket.IO` `WebSockets ws` `WebRTC` `PeerJS` `Y-WebRTC` `Yjs` `CRDTs`
+<strong>Real-time and Collaboration:</strong> `Socket.IO` `WebSockets ws` `WebRTC` `PeerJS` `Y-WebRTC` `Yjs` `CRDTs`
 
 <strong>Progressive Web Apps:</strong> `Vite PWA Plugin` `Serwist` `Service Workers` `Offline Caching`
 
@@ -126,13 +200,13 @@ The complete skills inventory is organized below for fast scanning while keeping
 <summary><strong>Backend, API, Desktop, and Mobile Engineering</strong></summary>
 <br />
 
-<strong>Backend frameworks and runtimes:</strong> `Node.js` `Express.js` `FastAPI` `Flask` `tRPC` `ASP.NET Core` `Laravel` `Spring Boot`
+<strong>Backend Frameworks and Runtimes:</strong> `Node.js` `Express.js` `FastAPI` `Flask` `tRPC` `ASP.NET Core` `Laravel` `Spring Boot`
 
-<strong>ORMs and database tooling:</strong> `Prisma ORM` `Drizzle ORM` `Entity Framework Core 8` `SQLAlchemy Async` `Alembic`
+<strong>ORMs and Database Tooling:</strong> `Prisma ORM` `Drizzle ORM` `Entity Framework Core 8` `SQLAlchemy Async` `Alembic`
 
-<strong>Authentication and security:</strong> `JWT` `jose` `Bcrypt` `Argon2` `Passport.js` `RBAC` `OAuth 2.0` `Google Auth`
+<strong>Authentication and Security:</strong> `JWT` `jose` `Bcrypt` `Argon2` `Passport.js` `RBAC` `OAuth 2.0` `Google Auth`
 
-<strong>Document and media automation:</strong> `QuestPDF` `ClosedXML` `CsvHelper` `jsPDF` `PDFKit` `PDF-Lib` `Sharp` `HTML2Canvas` `SheetJS XLSX` `Python-PPTX` `ReportLab`
+<strong>Document and Media Automation:</strong> `QuestPDF` `ClosedXML` `CsvHelper` `jsPDF` `PDFKit` `PDF-Lib` `Sharp` `HTML2Canvas` `SheetJS XLSX` `Python-PPTX` `ReportLab`
 
 <strong>Desktop:</strong> `C#/.NET 8 WPF` `XAML` `MVVM Toolkit` `MaterialDesignThemes` `Electron` `PyQt5` `PyInstaller` `cx_Freeze`
 
@@ -141,18 +215,18 @@ The complete skills inventory is organized below for fast scanning while keeping
 </details>
 
 <details>
-<summary><strong>Data Platforms, Cloud, DevOps, and Infrastructure</strong></summary>
+<summary><strong>Databases, Cloud, DevOps, and Infrastructure</strong></summary>
 <br />
 
-<strong>Relational databases:</strong> `PostgreSQL` `Neon Serverless Postgres` `MySQL` `MariaDB` `SQLite WAL Mode`
+<strong>Relational:</strong> `PostgreSQL` `Neon Serverless Postgres` `MySQL` `MariaDB` `SQLite WAL Mode`
 
-<strong>NoSQL and cloud databases:</strong> `MongoDB` `Supabase` `Firebase Firestore` `Firebase Realtime Database` `Redis Caching`
+<strong>NoSQL and Cloud Databases:</strong> `MongoDB` `Supabase` `Firebase Firestore` `Firebase Realtime Database` `Redis Caching`
 
-<strong>Cloud providers:</strong> `Google Cloud Platform` `AWS S3` `Amazon Bedrock` `Cloudflare Workers` `Cloudflare Pages` `Wrangler` `Vercel`
+<strong>Cloud Providers:</strong> `Google Cloud Platform` `AWS S3` `Amazon Bedrock` `Cloudflare Workers` `Cloudflare Pages` `Wrangler` `Vercel`
 
 <strong>Containers and CI/CD:</strong> `Docker` `GitHub Actions CI/CD` `Multi-platform Build and Release` `Velopack` `Inno Setup`
 
-<strong>Version control:</strong> `Git` `GitHub` `GitLab`
+<strong>Version Control:</strong> `Git` `GitHub` `GitLab`
 
 </details>
 
@@ -160,11 +234,11 @@ The complete skills inventory is organized below for fast scanning while keeping
 <summary><strong>Systems, Security, Privacy, and Networks</strong></summary>
 <br />
 
-<strong>Windows API and automation:</strong> `Win32 API` `pywin32` `winreg` `ctypes` `PyAutoGUI` `pycaw` `Core Audio` `Screen and Power Management` `psutil` `Windows Driver and System Maintenance Automation`
+<strong>Windows API and Automation:</strong> `Win32 API` `pywin32` `winreg` `ctypes` `PyAutoGUI` `pycaw` `Core Audio` `Screen and Power Management` `psutil` `Windows Driver and System Maintenance Automation`
 
-<strong>Registry and security hardening:</strong> `Windows Registry Tweaks` `.reg` `Windows Defender Management` `Windows Firewall Management` `DPAPI Encryption` `ProtectedData` `Hardware ID Licensing`
+<strong>Registry and Security Hardening:</strong> `Windows Registry Tweaks` `.reg` `Windows Defender Management` `Windows Firewall Management` `DPAPI Encryption` `ProtectedData` `Hardware ID Licensing`
 
-<strong>Privacy and Tor engineering:</strong> `Tor Network` `Onion v3 Hidden Services` `torrc` `Vanity Onion Key Generation` `mkp224o` `Tor SOCKS Proxy Integration` `Privacy-preserving Web Deployment`
+<strong>Privacy and Tor Engineering:</strong> `Tor Network` `Onion v3 Hidden Services` `torrc` `Vanity Onion Key Generation` `mkp224o` `Tor SOCKS Proxy Integration` `Privacy-preserving Web Deployment`
 
 </details>
 
@@ -172,11 +246,11 @@ The complete skills inventory is organized below for fast scanning while keeping
 <summary><strong>IoT, Robotics, Embedded Systems, and Architecture</strong></summary>
 <br />
 
-<strong>Hardware and sensors:</strong> `Raspberry Pi` `RPi.GPIO` `Adafruit DHT` `Temperature and Humidity Sensors` `MQ Gas Sensors` `Motion and PIR Sensors` `Fire Suppression Systems` `Autonomous Navigation Logic`
+<strong>Hardware and Sensors:</strong> `Raspberry Pi` `RPi.GPIO` `Adafruit DHT` `Temperature and Humidity Sensors` `MQ Gas Sensors` `Motion and PIR Sensors` `Fire Suppression Systems` `Autonomous Navigation Logic`
 
-<strong>Architectural patterns:</strong> `Clean Architecture` `Domain-Driven Design` `CQRS` `MVVM` `MVC` `RESTful API Design`
+<strong>Architectural Patterns:</strong> `Clean Architecture` `Domain-Driven Design` `CQRS` `MVVM` `MVC` `RESTful API Design`
 
-<strong>Computer science foundations:</strong> `Data Structures and Algorithms` `Object-Oriented Programming` `Agile` `Scrum` `Cybersecurity Fundamentals` `Blockchain Principles`
+<strong>Computer Science Foundations:</strong> `Data Structures and Algorithms` `Object-Oriented Programming` `Agile` `Scrum` `Cybersecurity Fundamentals` `Blockchain Principles`
 
 </details>
 
@@ -188,54 +262,25 @@ The complete skills inventory is organized below for fast scanning while keeping
 
 </details>
 
-## Education and Recognition
+## Education
 
-| Academic or professional milestone | Detail |
-|:---|:---|
-| Bachelor of Science in Computer Science and Engineering | [Atish Dipankar University of Science and Technology](https://adust.edu.bd/), CGPA 3.58 out of 4.00, 151 credits earned, expected Aug 2026 |
-| Higher Secondary Certificate, Science | Adamjee Cantonment College, GPA 5.00 out of 5.00 |
-| Secondary School Certificate, Science | Civil Aviation School and College, GPA 5.00 out of 5.00 |
-| Zero Olympiad 2026 | National Champion in the SDG Achiever category and recognized as a Young SDG Fellow by the Commonwealth Students' Association |
-| Global Quantum Mechanics Challenge 2026 | Advanced to the semifinals |
-| International Computer Science Competition 2026 | Advanced to the pre-final stage |
+| Qualification | Institution | Result or status |
+|:---|:---|:---|
+| Bachelor of Science in Computer Science and Engineering | [Atish Dipankar University of Science and Technology](https://adust.edu.bd/) | CGPA 3.58 out of 4.00, 151 credits earned, expected Aug 2026 |
+| Higher Secondary Certificate, Science | Adamjee Cantonment College | GPA 5.00 out of 5.00 |
+| Secondary School Certificate, Science | Civil Aviation School and College | GPA 5.00 out of 5.00 |
 
-My professional development includes AI+ Foundation and AI+ Prompt Engineer Level 1 certifications, machine learning and time-series coursework, OpenAI and LangChain application development, NSDA Level 3 web design and development, PHP and Laravel application development, introductory Google Cloud and Microsoft Azure training, and NHCPS emergency-response credentials.
+## Recognition and Professional Development
 
-## GitHub Activity
+I was named National Champion in the SDG Achiever category at Zero Olympiad 2026 and recognized as a Young SDG Fellow by the Commonwealth Students' Association. I also advanced to the semifinals of the Global Quantum Mechanics Challenge 2026 and to the pre-final stage of the International Computer Science Competition 2026.
 
-<div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=kholipha-ahmmad-al-amin&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub contribution statistics" width="49%" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kholipha-ahmmad-al-amin&layout=compact&langs_count=10&hide_border=true&theme=tokyonight" alt="Most used programming languages" width="49%" />
-</div>
+My professional development includes AI+ Foundation and AI+ Prompt Engineer Level 1 certifications, machine learning and time-series coursework, OpenAI and LangChain application development, NSDA Level 3 web design and development, PHP and Laravel application development, introductory Google Cloud and Microsoft Azure training, and NHCPS credentials in CPR, AED, First Aid, BLS, ACLS, PALS, and Bloodborne Pathogens.
 
-<br />
+## Collaboration
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=kholipha-ahmmad-al-amin&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak statistics" width="70%" />
-</div>
+I am interested in technically ambitious work that sits between software engineering, applied research, and measurable business outcomes. I welcome conversations about SaaS architecture, full-stack product development, computer vision, predictive analytics, data workflows, and technology initiatives that expand access to practical skills.
 
-<br />
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kholipha-ahmmad-al-amin&theme=tokyonight" alt="GitHub profile contribution details" width="98%" />
-</div>
-
-<br />
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kholipha-ahmmad-al-amin&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="98%" />
-</div>
-
-### Selected Repository Metrics
-
-<div align="center">
-  <a href="https://github.com/kholipha-ahmmad-al-amin/computer-vision-image-restoration"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=computer-vision-image-restoration&theme=tokyonight&hide_border=true" alt="Computer vision image restoration repository statistics" width="49%" /></a>
-  <a href="https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=time-series-loadshedding-forecast&theme=tokyonight&hide_border=true" alt="Electricity loadshedding forecast repository statistics" width="49%" /></a>
-  <a href="https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=jupyter-mental-stress-text-study&theme=tokyonight&hide_border=true" alt="Mental stress text study repository statistics" width="49%" /></a>
-  <a href="https://github.com/kholipha-ahmmad-al-amin/auto-cut-studio"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=auto-cut-studio&theme=tokyonight&hide_border=true" alt="Auto Cut Studio repository statistics" width="49%" /></a>
-</div>
-
-## Professional Network
+## Professional and Public Links
 
 <details>
 <summary><strong>Academic, research, and knowledge</strong></summary>
@@ -274,20 +319,20 @@ My professional development includes AI+ Foundation and AI+ Prompt Engineer Leve
 
 | Platform | Profile |
 |:---|:---|
-| GitHub | [Open-source work](https://github.com/kholipha-ahmmad-al-amin) |
-| GitLab | [Code and projects](https://gitlab.com/kholipha.ahmmad.al.amin) |
+| GitHub | [Open-source work and repositories](https://github.com/kholipha-ahmmad-al-amin) |
+| GitLab | [Code and project profile](https://gitlab.com/kholipha.ahmmad.al.amin) |
 | Kaggle | [Data science profile](https://www.kaggle.com/kholiphaahmmadalamin) |
 | Hugging Face | [Machine learning profile](https://huggingface.co/kholipha-ahmmad-al-amin) |
 | Google Developer Profile | [Developer profile](https://me.developers.google.com/u/kholipha) |
 | Replit | [Coding profile](https://replit.com/@kholifaahmadala) |
-| Devpost | [Hackathon profile](https://devpost.com/kholifaahmadalamin) |
+| Devpost | [Hackathon and project profile](https://devpost.com/kholifaahmadalamin) |
 | HackerRank | [Programming profile](https://www.hackerrank.com/profile/kholifaahmadala1) |
 | LeetCode | [Problem-solving profile](https://leetcode.com/u/Kholipha/) |
 | Stack Overflow | [Developer profile](https://stackoverflow.com/users/30971020/kholipha-ahmmad-al-amin) |
 | CodeDex | [Learning profile](https://www.codedex.io/@anms5519) |
 | Credly | [Credentials profile](https://www.credly.com/users/kholipha-ahmmad-al-amin) |
-| DEV Community | [Technical writing](https://dev.to/kholipha_ahmmadalamin_0) |
-| Twine | [Creative services](https://www.twine.net/kholifaahmadalamin94) |
+| DEV Community | [Technical writing profile](https://dev.to/kholipha_ahmmadalamin_0) |
+| Twine | [Creative services profile](https://www.twine.net/kholifaahmadalamin94) |
 | Product Hunt | [Product profile](https://www.producthunt.com/@kholipha_ahmmad_al_amin) |
 
 </details>
@@ -307,7 +352,7 @@ My professional development includes AI+ Foundation and AI+ Prompt Engineer Leve
 | Vimeo | [Video portfolio](https://vimeo.com/kholiphaahmmadalamin) |
 | Tumblr | [Creative profile](https://www.tumblr.com/kholiphaahmmadal-amin) |
 | Pinterest | [Visual profile](https://www.pinterest.com/kholiphaahmmadalamin/) |
-| TikTok | [Short-form video](https://www.tiktok.com/@kholiphaahmmadalamin) |
+| TikTok | [Short-form video profile](https://www.tiktok.com/@kholiphaahmmadalamin) |
 
 </details>
 
@@ -330,16 +375,59 @@ My professional development includes AI+ Foundation and AI+ Prompt Engineer Leve
 
 </details>
 
+## GitHub Activity and Statistics
+
+<div align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=kholipha-ahmmad-al-amin&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&theme=tokyonight" alt="GitHub contribution statistics" width="49%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=kholipha-ahmmad-al-amin&layout=compact&langs_count=10&hide_border=true&theme=tokyonight" alt="Most used programming languages" width="49%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=kholipha-ahmmad-al-amin&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub contribution streak statistics" width="70%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kholipha-ahmmad-al-amin&theme=tokyonight" alt="GitHub profile contribution details" width="98%" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kholipha-ahmmad-al-amin&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="GitHub contribution activity graph" width="98%" />
+</div>
+
+### Selected Repository Metrics
+
+<div align="center">
+  <a href="https://github.com/kholipha-ahmmad-al-amin/computer-vision-image-restoration"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=computer-vision-image-restoration&theme=tokyonight&hide_border=true" alt="Computer vision image restoration repository statistics" width="49%" /></a>
+  <a href="https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=time-series-loadshedding-forecast&theme=tokyonight&hide_border=true" alt="Electricity loadshedding forecast repository statistics" width="49%" /></a>
+  <a href="https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=jupyter-mental-stress-text-study&theme=tokyonight&hide_border=true" alt="Mental stress text study repository statistics" width="49%" /></a>
+  <a href="https://github.com/kholipha-ahmmad-al-amin/auto-cut-studio"><img src="https://github-readme-stats-fast.vercel.app/api/pin/?username=kholipha-ahmmad-al-amin&repo=auto-cut-studio&theme=tokyonight&hide_border=true" alt="Auto Cut Studio repository statistics" width="49%" /></a>
+</div>
+
 ## Contact
 
-| Channel | Contact |
-|:---|:---|
-| Email | [kholifaahmadalamin@gmail.com](mailto:kholifaahmadalamin@gmail.com) |
-| Phone | [+880 1320 389539](tel:+8801320389539) |
-| WhatsApp | [Message on WhatsApp](https://wa.me/8801320389539) |
-| Telegram | [Message on Telegram](https://t.me/+8801320389539) |
-| Schedule | [Book a conversation](https://cal.com/kholipha-ahmmad-al-amin/) |
+<table>
+<tr>
+<td>Email</td>
+<td><a href="mailto:kholifaahmadalamin@gmail.com">kholifaahmadalamin@gmail.com</a></td>
+<td>Phone</td>
+<td><a href="tel:+8801320389539">+880 1320 389539</a></td>
+</tr>
+<tr>
+<td>WhatsApp</td>
+<td><a href="https://wa.me/8801320389539">Message on WhatsApp</a></td>
+<td>Telegram</td>
+<td><a href="https://t.me/+8801320389539">Message on Telegram</a></td>
+</tr>
+<tr>
+<td>Schedule</td>
+<td colspan="3"><a href="https://cal.com/kholipha-ahmmad-al-amin/">Book a conversation</a></td>
+</tr>
+</table>
 
-<p align="center">
-  <small>Profile content reflects the experience, research, education, technical skills, and professional links presented in my current materials.</small>
-</p>
+<p align="center"><small>Profile content reflects the experience, research, technical skills, education, and professional links presented in my current materials.</small></p>

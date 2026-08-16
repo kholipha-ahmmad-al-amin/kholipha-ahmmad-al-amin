@@ -1,117 +1,111 @@
 <div align="center">
-
-# 🚀 Hello, I'm Kholipha Ahmmad Al-Amin
-## 🇧🇩 Multidisciplinary Software Engineer | SaaS Founder | AI & Data Practitioner
-
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Software+Engineer+%26+Full-Stack+Dev;SaaS+Founder+at+EquiSaaS+BD;AI+%26+Machine+Learning+Practitioner;Building+Premium+Digital+Experiences)](https://git.io/typing-svg)
-
-<p align="center">
-  <a href="https://kholipha-ahmmad-al-amin.equisaas-bd.com/"><b>Portfolio</b></a> •
-  <a href="https://www.linkedin.com/in/kholipha-ahmmad-al-amin/"><b>LinkedIn</b></a> •
-  <a href="https://cal.com/kholipha-ahmmad-al-amin/"><b>Hire Me / Meet</b></a> •
-  <a href="mailto:kholifaahmadalamin@gmail.com"><b>Email</b></a>
-</p>
-
+  <h1>Kholipha Ahmmad Al-Amin</h1>
+  <p><strong>Multidisciplinary Software Engineer | SaaS Founder | AI and Data Practitioner</strong></p>
+  <p>Designing dependable software, applied machine learning systems, and business-ready digital products from Bangladesh.</p>
+  <p>
+    <a href="https://kholipha-ahmmad-al-amin.equisaas-bd.com/">Portfolio</a>
+    <span> | </span>
+    <a href="https://www.linkedin.com/in/kholipha-ahmmad-al-amin/">LinkedIn</a>
+    <span> | </span>
+    <a href="https://orcid.org/0009-0006-6747-304X">ORCID</a>
+    <span> | </span>
+    <a href="mailto:kholifaahmadalamin@gmail.com">Email</a>
+  </p>
 </div>
 
----
+## Professional Profile
 
-### 💡 About Me
-I help teams turn ideas into reliable web products, AI-enabled workflows, and polished user experiences that are ready for real users. My background spans **React ecosystems, MERN and Laravel workflows, applied machine learning, modern UI/UX execution**, and product systems designed for real business value.
+I am a Computer Science and Engineering professional focused on building software that is useful, maintainable, and grounded in real operational needs. My work combines full-stack product engineering, AI-enabled workflows, data analytics, and enterprise systems architecture.
 
-- 💼 **Current Roles:** Founder & CEO at [EquiSaaS BD](https://equisaas-bd.com/), Principal Consultant at [AR IT Consultancy](https://aritconsultancy.com/)
-- 🔬 **Research & AI Focus:** Computer Vision, Applied ML, NLP, Healthcare predictions *(THETAEnhancer+, Stroke Risk Assessment)*
-- 🎓 **Credentials:** Over 190+ verified certifications including **AI+ Foundation**, **NSDA Level 3**, and **EF SET C1**
-- 💬 **Ask me about:** SaaS architecture, Full-stack delivery, AI prototypes, or building premium digital products
-- 📍 **Location:** Dhaka, Bangladesh
+As Founder and Chief Executive Officer of [EquiSaaS BD](https://equisaas-bd.com/), I lead the development of cooperative technology initiatives, SaaS ecosystems, and localized digital products. Through [AR IT Consultancy](https://aritconsultancy.com/), I work on technical architecture, software delivery, and digital growth systems for clients across the United States, United Kingdom, Canada, and Australia.
 
----
+My long-term objective is to connect rigorous computer science research with practical, inclusive technology that creates measurable value for organizations, communities, and young professionals.
 
-### 🛠️ Tech Stack & Arsenal
+## Current Focus
 
-<details open>
-<summary><b>💻 Languages & Core</b></summary>
-<br/>
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS" />
-</p>
-</details>
+| Area | Current work | Direction |
+|:---|:---|:---|
+| Applied artificial intelligence | Computer vision, deep learning, natural language processing, and predictive analytics | Translating research methods into usable systems |
+| Computer vision research | [THETAEnhancer+](https://thetaenhancer.onrender.com) | Restoring degraded visual data and enhancing low-resolution imagery |
+| Predictive analytics | [Electricity loadshedding forecast](https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast) | Studying grid instability and demand patterns in Bangladesh |
+| SaaS and enterprise systems | EquiPulse AI, offline-first ERP and POS concepts, and multi-tenant applications | Building resilient tools for real business operations |
+| Technical consulting | Architecture, AI-driven workflows, and conversion-focused digital systems | Helping teams move from ideas to dependable delivery |
 
-<details open>
-<summary><b>⚛️ Frameworks & Libraries</b></summary>
-<br/>
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next JS" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-</p>
-</details>
+## Selected Experience
 
-<details open>
-<summary><b>🗄️ Database, Cloud & Tools</b></summary>
-<br/>
-<p>
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</p>
-</details>
+| Role | Organization | Period | Scope |
+|:---|:---|:---:|:---|
+| Founder and Chief Executive Officer | [EquiSaaS BD](https://equisaas-bd.com/) | Jan 2024 to present | Leading a decentralized, sweat-equity-driven technology cooperative connecting skill development and software production across Bangladesh |
+| Principal Consultant and Software Engineer | [AR IT Consultancy](https://aritconsultancy.com/) | Jan 2023 to present | Directing system architecture, software engineering, AI-enabled workflows, and ROI-focused digital solutions |
+| Data Analytics and Cybersecurity Specialist, job simulations | Tata Consultancy Services and Deloitte via Forage | Mar 2024 to Jul 2024 | Analyzed more than 50,000 corporate records, built Power BI dashboards, and identified 15 critical vulnerabilities in simulated security assessments |
+| WordPress Design and Developer Intern | Akbor Skills Development Limited | Feb 2024 to Aug 2024 | Developed responsive WordPress applications and improved page load performance by 40 percent |
 
-<details open>
-<summary><b>🤖 AI & Data Science</b></summary>
-<br/>
-<p>
-  <img src="https://img.shields.io/badge/Deep_Learning-FF9900?style=for-the-badge&logo=tensorflow&logoColor=white" alt="Deep Learning" />
-  <img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision" />
-  <img src="https://img.shields.io/badge/Data_Analytics-1E88E5?style=for-the-badge&logo=googleanalytics&logoColor=white" alt="Data Analytics" />
-</p>
-</details>
+## Research and Engineering Portfolio
 
----
+| Project | Methods | Contribution |
+|:---|:---|:---|
+| [THETAEnhancer+](https://thetaenhancer.onrender.com) | Python, deep learning, computer vision | An AI-driven image restoration framework for reconstructing degraded visual data and enhancing low-resolution imagery |
+| [Computer Vision Image Restoration](https://github.com/kholipha-ahmmad-al-amin/computer-vision-image-restoration) | Python, PyTorch, image processing | Research-oriented experimentation in image restoration and visual quality improvement |
+| [Electricity Loadshedding Forecast](https://github.com/kholipha-ahmmad-al-amin/time-series-loadshedding-forecast) | Python, machine learning, time series analysis | Predictive modelling for grid instability and loadshedding patterns in the Bangladesh National Grid |
+| [Mental Stress Text Study](https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study) | NLP, text classification, Jupyter | Feature extraction and classification of mental stress signals in social media text |
+| KNN Breast Cancer Diagnostic Pipeline | Scikit-learn, Pandas, data preprocessing | A standardized diagnostic workflow using median imputation, feature scaling, and K-nearest neighbors with k = 3 |
 
-### 🚀 Highlighted Work
+## Technology Landscape
 
-| 🏢 **EquiSaaS BD & Web Platforms** | 🤖 **AI, Data & Automation Tools** |
+### Languages
+
+`Python` `C` `C++` `Java` `JavaScript` `TypeScript` `PHP` `SQL` `C#` `Swift` `Kotlin` `Dart` `Go`
+
+### Web and Application Engineering
+
+`React` `Next.js` `Node.js` `Express` `Vue.js` `Laravel` `Spring Boot` `Flask` `HTML5` `CSS3` `Tailwind CSS`
+
+### AI, Data, and Research
+
+`Pandas` `NumPy` `Scikit-learn` `PyTorch` `TensorFlow` `Matplotlib` `Jupyter` `Natural Language Processing` `Computer Vision` `Prompt Engineering`
+
+### Cloud, DevOps, and Data Platforms
+
+`Git` `GitHub` `Docker` `AWS` `Google Cloud Platform` `Firebase` `MySQL` `PostgreSQL` `MongoDB` `MariaDB`
+
+### Product, Design, and Visualization
+
+`Figma` `Power BI` `Tableau` `Blender` `AutoCAD` `Adobe Creative Suite` `DaVinci Resolve`
+
+## Education
+
+| Qualification | Institution | Result or status |
+|:---|:---|:---|
+| Bachelor of Science in Computer Science and Engineering | [Atish Dipankar University of Science and Technology](https://adust.edu.bd/) | CGPA 3.58 out of 4.00, 151 credits earned, expected Aug 2026 |
+| Higher Secondary Certificate, Science | Adamjee Cantonment College | GPA 5.00 out of 5.00 |
+| Secondary School Certificate, Science | Civil Aviation School and College | GPA 5.00 out of 5.00 |
+
+## Recognition and Professional Development
+
+I was named National Champion in the SDG Achiever category at Zero Olympiad 2026 and recognized as a Young SDG Fellow by the Commonwealth Students' Association. I also advanced to the semifinals of the Global Quantum Mechanics Challenge 2026 and to the pre-final stage of the International Computer Science Competition 2026.
+
+My professional development includes AI+ Foundation and AI+ Prompt Engineer Level 1 certifications, machine learning and time-series coursework, OpenAI and LangChain application development, NSDA Level 3 web design and development, PHP and Laravel application development, and introductory Google Cloud and Microsoft Azure training. I also hold CPR, AED, BLS, ACLS, PALS, and Bloodborne Pathogens credentials through NHCPS.
+
+## Collaboration
+
+I am interested in technically ambitious work that sits between software engineering, applied research, and measurable business outcomes. I welcome conversations about SaaS architecture, full-stack product development, computer vision, predictive analytics, data workflows, and technology initiatives that expand access to practical skills.
+
+## Contact
+
+| Channel | Link |
 |:---|:---|
-| **[Maison MAH](https://theafjal.com/)** - Luxury Next.js 15 portfolio | **[THETAEnhancer+](https://thetaenhancer.onrender.com)** - AI image enhancement |
-| **[Olio The Cafe & Resto](https://olioresto.equisaas-bd.com/)** - Production POS & Management | **[Auto Cut Studio](https://github.com/kholipha-ahmmad-al-amin/auto-cut-studio)** - Smart video toolkit |
-| **[Motionly Media](https://motionly.media/)** - Premium Agency platform | **VisionX** - CV workflows & deep learning |
+| Email | [kholifaahmadalamin@gmail.com](mailto:kholifaahmadalamin@gmail.com) |
+| Portfolio | [kholipha-ahmmad-al-amin.equisaas-bd.com](https://kholipha-ahmmad-al-amin.equisaas-bd.com/) |
+| LinkedIn | [linkedin.com/in/kholipha-ahmmad-al-amin](https://www.linkedin.com/in/kholipha-ahmmad-al-amin/) |
+| ORCID | [0009-0006-6747-304X](https://orcid.org/0009-0006-6747-304X) |
+| Schedule a conversation | [cal.com/kholipha-ahmmad-al-amin](https://cal.com/kholipha-ahmmad-al-amin/) |
+| X | [x.com/al_amin5519](https://x.com/al_amin5519) |
 
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=kholipha-ahmmad-al-amin&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kholipha-ahmmad-al-amin&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" width="48%" />
-</div>
-
-<br/>
+## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kholipha-ahmmad-al-amin&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Top Languages" width="60%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=kholipha-ahmmad-al-amin&show_icons=true&hide_border=true&rank_icon=github&theme=default" alt="GitHub contribution statistics" width="49%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kholipha-ahmmad-al-amin&layout=compact&hide_border=true&theme=default" alt="Most used programming languages" width="49%" />
 </div>
 
----
-
-### 🤝 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/kholipha-ahmmad-al-amin/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://kholipha-ahmmad-al-amin.equisaas-bd.com/"><img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://x.com/al_amin5519"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://cal.com/kholipha-ahmmad-al-amin/"><img src="https://img.shields.io/badge/Cal.com-111827?style=for-the-badge&logo=cal.com&logoColor=white" alt="Cal.com" /></a>
-</p>
-
-<p align="center">
-  <i>"Building products, AI-powered systems, and client-ready digital experiences."</i>
-</p>
+<p align="center"><small>Profile content reflects the experience, research, education, and professional interests presented in my current resume.</small></p>

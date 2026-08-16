@@ -1,0 +1,57 @@
+<svg width="1400" height="300" viewBox="0 0 1400 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Abstract technology profile banner</title>
+  <desc id="desc">A dark navy, blue, and emerald abstract technology background with flowing data lines and luminous nodes.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#070B17"/>
+      <stop offset="0.58" stop-color="#101D3A"/>
+      <stop offset="1" stop-color="#0A3C46"/>
+    </linearGradient>
+    <linearGradient id="line" x1="760" y1="35" x2="1370" y2="285" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#93C5FD" stop-opacity="0.86"/>
+      <stop offset="1" stop-color="#6EE7B7" stop-opacity="0.28"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1195 95) rotate(123) scale(244 360)">
+      <stop stop-color="#60A5FA" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="blur" x="-80" y="-80" width="1560" height="460" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="32"/>
+    </filter>
+    <clipPath id="rounded">
+      <rect width="1400" height="300" rx="24"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <rect width="1400" height="300" fill="url(#background)"/>
+    <ellipse cx="1195" cy="95" rx="250" ry="180" fill="url(#glow)" filter="url(#blur)"/>
+    <ellipse cx="1300" cy="275" rx="170" ry="95" fill="#34D399" fill-opacity="0.08" filter="url(#blur)"/>
+    <rect x="70" y="48" width="5" height="204" rx="2.5" fill="#6EE7B7"/>
+    <path d="M765 318C880 247 889 105 1008 45C1083 7 1142 19 1205 -35" stroke="url(#line)" stroke-width="2" stroke-opacity="0.58"/>
+    <path d="M830 340C942 232 975 144 1072 83C1147 36 1224 57 1384 -15" stroke="url(#line)" stroke-width="1.5" stroke-opacity="0.38"/>
+    <path d="M1012 314C1091 238 1111 148 1210 98C1270 68 1328 75 1420 26" stroke="url(#line)" stroke-width="1.25" stroke-opacity="0.32"/>
+    <g fill="#BFDBFE">
+      <circle cx="1008" cy="45" r="4"/>
+      <circle cx="1072" cy="83" r="3"/>
+      <circle cx="1210" cy="98" r="4"/>
+      <circle cx="1310" cy="58" r="3"/>
+      <circle cx="1148" cy="210" r="2.5"/>
+    </g>
+    <g opacity="0.24" stroke="#93C5FD" stroke-width="1">
+      <path d="M960 30H1078"/>
+      <path d="M960 42H1045"/>
+      <path d="M960 54H1095"/>
+      <path d="M1138 248H1310"/>
+      <path d="M1138 260H1262"/>
+      <path d="M1138 272H1330"/>
+    </g>
+    <g opacity="0.15" stroke="#6EE7B7" stroke-width="1">
+      <path d="M160 74H570"/>
+      <path d="M160 88H480"/>
+      <path d="M160 102H620"/>
+      <path d="M160 212H420"/>
+      <path d="M160 226H520"/>
+      <path d="M160 240H360"/>
+    </g>
+  </g>
+</svg>

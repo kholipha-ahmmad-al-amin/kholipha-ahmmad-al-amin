@@ -54,27 +54,141 @@ My long-term objective is to connect rigorous computer science research with pra
 | [Mental Stress Text Study](https://github.com/kholipha-ahmmad-al-amin/jupyter-mental-stress-text-study) | NLP, text classification, Jupyter | Feature extraction and classification of mental stress signals in social media text |
 | KNN Breast Cancer Diagnostic Pipeline | Scikit-learn, Pandas, data preprocessing | A standardized diagnostic workflow using median imputation, feature scaling, and K-nearest neighbors with k = 3 |
 
-## Technology Landscape
+## Technical Skills
 
-### Languages
+The following inventory presents the technologies, frameworks, platforms, and engineering concepts used across my software projects, research work, product development, and technical experiments.
 
-`Python` `C` `C++` `Java` `JavaScript` `TypeScript` `PHP` `SQL` `C#` `Swift` `Kotlin` `Dart` `Go`
+<details open>
+<summary><strong>Programming and Scripting</strong></summary>
+<br />
 
-### Web and Application Engineering
+`Python` `C#` `C++` `Java` `JavaScript ES6+` `TypeScript` `PHP` `Go` `Kotlin` `Swift` `Dart` `SQL` `PowerShell` `Windows Batch Scripting (.bat)` `HTML5` `CSS3/SCSS` `LaTeX`
 
-`React` `Next.js` `Node.js` `Express` `Vue.js` `Laravel` `Spring Boot` `Flask` `HTML5` `CSS3` `Tailwind CSS`
+</details>
 
-### AI, Data, and Research
+<details open>
+<summary><strong>AI, Machine Learning, and Data Science</strong></summary>
+<br />
 
-`Pandas` `NumPy` `Scikit-learn` `PyTorch` `TensorFlow` `Matplotlib` `Jupyter` `Natural Language Processing` `Computer Vision` `Prompt Engineering`
+<strong>Frameworks and Libraries:</strong> `PyTorch` `TensorFlow` `Keras` `Scikit-learn` `XGBoost` `CatBoost` `LightGBM` `Imbalanced-learn` `ONNX` `Deep Learning` `Natural Language Processing`
 
-### Cloud, DevOps, and Data Platforms
+<strong>Generative AI and LLM Engineering:</strong> `LangChain` `Groq SDK` `Google Gemini API` `Google GenAI SDK` `Amazon Bedrock` `Hugging Face Transformers` `DistilBERT Fine-tuning` `GGUF Models` `Prompt Engineering`
 
-`Git` `GitHub` `Docker` `AWS` `Google Cloud Platform` `Firebase` `MySQL` `PostgreSQL` `MongoDB` `MariaDB`
+<strong>Computer Vision and Image Processing:</strong> `OpenCV` `Real-ESRGAN` `Super-resolution` `Pillow/PIL` `PyTesseract OCR` `Thermal Imaging` `Survivor Detection Models`
 
-### Product, Design, and Visualization
+<strong>Explainable AI:</strong> `SHAP` `LIME`
+
+<strong>Data Analytics and Visualization:</strong> `Pandas` `NumPy` `DuckDB WASM` `Apache Arrow` `Matplotlib` `Seaborn` `Recharts` `WordCloud` `Joblib` `Jupyter`
+
+</details>
+
+<details open>
+<summary><strong>Web Development and Modern Frontend</strong></summary>
+<br />
+
+<strong>Frontend Frameworks and Libraries:</strong> `React 18/19` `Next.js App Router` `Next.js Pages Router` `Vite` `TanStack Start` `TanStack Router` `Vue.js` `Angular` `Wouter`
+
+<strong>State Management and Data Fetching:</strong> `TanStack React Query` `Zustand` `Context API` `Redux`
+
+<strong>UI Systems and Styling:</strong> `Tailwind CSS v3/v4` `Radix UI` `Base UI` `Material UI` `Framer Motion` `Motion 11` `Lucide React` `React Icons` `Sonner` `CMDK` `Embla Carousel`
+
+<strong>3D Web and Graphics:</strong> `Three.js` `React Three Fiber` `Drei` `Troika Three` `WebGL` `Canvas API` `Satori` `Resvg` `Yoga WASM`
+
+<strong>Real-time and Collaboration:</strong> `Socket.IO` `WebSockets ws` `WebRTC` `PeerJS` `Y-WebRTC` `Yjs` `CRDTs`
+
+<strong>Progressive Web Apps:</strong> `Vite PWA Plugin` `Serwist` `Service Workers` `Offline Caching`
+
+</details>
+
+<details open>
+<summary><strong>Backend and API Engineering</strong></summary>
+<br />
+
+<strong>Frameworks and Runtimes:</strong> `Node.js` `Express.js` `FastAPI` `Flask` `tRPC` `ASP.NET Core` `Laravel` `Spring Boot`
+
+<strong>ORMs and Database Tooling:</strong> `Prisma ORM` `Drizzle ORM` `Entity Framework Core 8` `SQLAlchemy Async` `Alembic`
+
+<strong>Authentication and Security:</strong> `JWT` `jose` `Bcrypt` `Argon2` `Passport.js` `RBAC` `OAuth 2.0` `Google Auth`
+
+<strong>Document and Media Automation:</strong> `QuestPDF` `ClosedXML` `CsvHelper` `jsPDF` `PDFKit` `PDF-Lib` `Sharp` `HTML2Canvas` `SheetJS XLSX` `Python-PPTX` `ReportLab`
+
+</details>
+
+<details open>
+<summary><strong>Desktop and Mobile Application Development</strong></summary>
+<br />
+
+<strong>Desktop:</strong> `C#/.NET 8 WPF` `XAML` `MVVM Toolkit` `MaterialDesignThemes` `Electron` `PyQt5` `PyInstaller` `cx_Freeze`
+
+<strong>Mobile:</strong> `Android Java/Kotlin` `Gradle` `Flutter` `Dart` `Capacitor`
+
+</details>
+
+<details open>
+<summary><strong>Databases and Storage</strong></summary>
+<br />
+
+<strong>Relational:</strong> `PostgreSQL` `Neon Serverless Postgres` `MySQL` `MariaDB` `SQLite WAL Mode`
+
+<strong>NoSQL and Cloud Databases:</strong> `MongoDB` `Supabase` `Firebase Firestore` `Firebase Realtime Database` `Redis Caching`
+
+</details>
+
+<details open>
+<summary><strong>Cloud, DevOps, and Infrastructure</strong></summary>
+<br />
+
+<strong>Cloud Providers:</strong> `Google Cloud Platform` `AWS S3` `Amazon Bedrock` `Cloudflare Workers` `Cloudflare Pages` `Wrangler` `Vercel`
+
+<strong>Containers and CI/CD:</strong> `Docker` `GitHub Actions CI/CD` `Multi-platform Build and Release` `Velopack` `Inno Setup`
+
+<strong>Version Control:</strong> `Git` `GitHub` `GitLab`
+
+</details>
+
+<details open>
+<summary><strong>Windows Systems and Security Automation</strong></summary>
+<br />
+
+<strong>Windows API and Automation:</strong> `Win32 API` `pywin32` `winreg` `ctypes` `PyAutoGUI` `pycaw` `Core Audio` `Screen and Power Management` `psutil` `Windows Driver and System Maintenance Automation`
+
+<strong>Registry and Security Hardening:</strong> `Windows Registry Tweaks` `.reg` `Windows Defender Management` `Windows Firewall Management` `DPAPI Encryption` `ProtectedData` `Hardware ID Licensing`
+
+</details>
+
+<details>
+<summary><strong>Privacy, Tor, and Network Engineering</strong></summary>
+<br />
+
+`Tor Network` `Onion v3 Hidden Services` `torrc` `Vanity Onion Key Generation` `mkp224o` `Tor SOCKS Proxy Integration` `Privacy-preserving Web Deployment`
+
+</details>
+
+<details>
+<summary><strong>IoT, Robotics, and Embedded Systems</strong></summary>
+<br />
+
+`Raspberry Pi` `RPi.GPIO` `Adafruit DHT` `Temperature and Humidity Sensors` `MQ Gas Sensors` `Motion and PIR Sensors` `Fire Suppression Systems` `Autonomous Navigation Logic`
+
+</details>
+
+<details>
+<summary><strong>Software Architecture and Computer Science</strong></summary>
+<br />
+
+<strong>Architectural Patterns:</strong> `Clean Architecture` `Domain-Driven Design` `CQRS` `MVVM` `MVC` `RESTful API Design`
+
+<strong>Core Concepts:</strong> `Data Structures and Algorithms` `Object-Oriented Programming` `Agile` `Scrum` `Cybersecurity Fundamentals` `Blockchain Principles`
+
+</details>
+
+<details>
+<summary><strong>Product, Design, and Visualization</strong></summary>
+<br />
 
 `Figma` `Power BI` `Tableau` `Blender` `AutoCAD` `Adobe Creative Suite` `DaVinci Resolve`
+
+</details>
 
 ## Education
 
